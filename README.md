@@ -13,7 +13,7 @@ Para isso, foi utilizado o modelo Star Schema, com uma tabela fato central conec
 
 ## Modelagem de dados
 
-![Diagrama Star Schema](imagesstar_schema.png)
+<img width="1221" height="640" alt="star_schema" src="https://github.com/user-attachments/assets/a06947bc-2788-41c3-9c79-15223f207263" />
 
 O modelo é composto por cinco tabelas
 
